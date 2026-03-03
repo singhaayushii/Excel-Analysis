@@ -4,6 +4,7 @@ Project Overview**
 This project evaluates call center performance metrics to support a strategic ₹1 Crore investment decision in operational expansion. The objective was to analyze historical operational data and recommend optimal allocation between voice and chat support channels based on performance efficiency and business impact.
 
 **Business Problem**
+
 The organization planned to invest ₹1 Crore into call center operations and required data-driven insights to determine:
 
 Whether to expand voice operations or chat operations
@@ -47,6 +48,7 @@ Agent Utilization Rate
 Cost Efficiency Metrics
 
 **Analysis Performed**
+
 Conducted comparative analysis between voice and chat channels across efficiency and SLA metrics.
 
 Identified chat operations as higher-performing in terms of resolution speed and scalability.
