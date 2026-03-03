@@ -73,6 +73,6 @@ Investment into chat channel expansion indicated stronger ROI potential.
 
 Based on performance, efficiency, and scalability metrics, the analysis recommended prioritizing investment toward expanding chat operations while optimizing voice operations for high-complexity queries.
 
-Outcome
+**Outcome**
 
 This project demonstrates the ability to perform structured operational analysis, evaluate ROI-driven decisions, and provide data-backed strategic recommendations supporting high-value investment decisions.
